@@ -1,0 +1,32 @@
+{
+  "name": "cybershield-detector",
+  "version": "1.0.0",
+  "description": "AI Phishing & Fraud Detector Web Application",
+  "main": "server/index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:frontend\" \"npm run dev:backend\"",
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev:backend": "node server/index.js",
+    "build": "cd frontend && npm run build",
+    "preview": "cd frontend && npm run preview",
+    "start": "node server/index.js"
+  },
+  "keywords": [
+    "phishing",
+    "fraud",
+    "detection",
+    "cybersecurity",
+    "ai"
+  ],
+  "author": "CyberShield Team",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.1"
+  }
+}
